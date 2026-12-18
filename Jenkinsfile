@@ -38,13 +38,13 @@ pipeline {
             }
         }
 
-        stage('Construcción de imagen Docker') {
-            steps {
-                echo 'Construyendo la imagen Docker...'
-                bat 'docker build -t inventario-express:1.0 .'
-            }
-        }
+       stage('Construcción de imagen Docker') {
+    steps {
+        echo 'Construyendo la imagen Docker...'
 
+        bat '"C:\\Users\\user\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.exe" build -t inventario-express:1.0 .'
+    }
+}
         stage('Despliegue simulado') {
             steps {
                 echo 'Despliegue realizado correctamente en ambiente de pruebas'
